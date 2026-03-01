@@ -1,0 +1,149 @@
+/*Estilos globais*/
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.divider,
+.divider-end {
+  width: 100%;
+  height: 1px;
+  margin: 36px 0;
+  background-color: #d9d9d9;
+}
+
+.divider-end {
+  margin: 40px auto;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  width: 1280px;
+  margin: 0 auto;
+}
+
+.headline {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: bold; /* A fonte fica em negrito */
+  color: #e1624f;
+  text-transform: uppercase; /* A fonte fica com todas as letras em maiúsculo */
+}
+
+/*Estilos normais*/
+
+.container {
+  width: 1120px;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 36px;
+  margin-top: 8px;
+}
+
+.description {
+  margin: 40px auto;
+}
+
+.description img {
+  border-radius: 28px; /* Adicionar o arredondamento da borda */
+  width: 100%; /* imagem ocupa 100% do tamanho disponível pra ela */
+  height: 660px;
+}
+
+.description p {
+  width: 100%;
+  margin-top: 24px;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 16px;
+  line-height: 22px;
+  font-style: italic; /* Muda estilo da fonte para itálico */
+  text-align: center;
+  color: #333333;
+  margin-top: 24px;
+}
+
+.title-list {
+  margin: 64px auto 20px;
+}
+
+.title-list h2 {
+  margin: 2px auto 8px;
+  font-size: 32px;
+  color: #1b1b1b;
+}
+
+.title-list .p-list {
+  font-size: 16px;
+  color: #333333;
+}
+
+main div img {
+  height: 375px;
+  object-fit: cover; /* Ajusta a proporção da imagem*/
+  margin-top: 44px;
+  border-radius: 28px; /* Adicionar o arredondamento da borda */
+  width: 100%; /* imagem ocupa 100% do tamanho disponível pra ela */
+}
+
+.content-card {
+  margin-top: 20px;
+}
+
+.content-card h3 {
+  font-size: 28px;
+  color: #1b1b1b;
+  margin-bottom: 2px;
+}
+
+.content-card p {
+  font-size: 16px;
+  color: #333333;
+}
+
+.azul {
+  color: #0c51a7;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.c-purple {
+  color: #591b98;
+}
+
+.c-pink {
+  color: #e5245e;
+}
+
+.c-orange {
+  color: #e95e10;
+}
+
+.c-purple,
+.c-pink,
+.c-orange {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.subtitle-description {
+  font-size: 16px;
+  text-align: center;
+  color: #333333;
+}
+
+footer {
+  text-align: center;
+  margin-top: 148px;
+  padding-bottom: 40px;
+}
+
+footer img {
+  vertical-align: middle;
+}
